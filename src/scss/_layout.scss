@@ -1,0 +1,43 @@
+.finder-window {
+  display: flex;
+  width: 84.375rem;
+  height: 51.25rem;
+  padding: 0.5rem 4.9375rem 0.5rem 0.5rem;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 2.375rem;
+  background: var(--color-red-text);
+  box-shadow: 16px 27px 19.4px 0 rgba(0, 0, 0, 0.25);
+}
+
+.side-bar {
+  display: flex;
+  width: 21.43575rem;
+  padding: 1.625rem;
+  flex-direction: column;
+  align-items: flex-start;
+  flex-shrink: 0;
+  gap: 12rem;
+  height: 50.20531rem;
+  border-radius: 2.375rem;
+  background: var(--color-green-bg);
+  padding: 2.5rem 1.875rem 2.5rem 2.5rem;
+  color: var(--color-red-text);
+}
+
+.finder-window a {
+  text-decoration: none;
+  font-family: "Credible", sans-serif;
+  font-size: 2.5rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.commentaire {
+  font-family: "Cascadia Code";
+  font-size: 1.25rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}

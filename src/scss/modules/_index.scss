@@ -1,0 +1,43 @@
+.finder-title {
+  color: var(--color-green-text);
+  font-family: Crédible;
+  font-size: 9.6875rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.finder-illustration {
+  height: 11.47988rem;
+  align-self: stretch;
+}
+
+.finder-texts-container {
+  display: flex;
+  width: 46.125rem;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  font-family: "Cascadia Code";
+  font-style: normal;
+  line-height: normal;
+}
+.finder-text1 {
+  color: var(--color-green-text);
+  font-size: 1.4375rem;
+  font-weight: 400;
+  width: 36.80925rem;
+}
+
+.finder-text2 {
+  color: hsl(69.1837deg 47.1154% 59.2157%);
+  text-align: right;
+  font-size: 1.19938rem;
+  font-weight: 250;
+  align-self: stretch;
+}
+
+.finder-name {
+  font-weight: 700;
+}
